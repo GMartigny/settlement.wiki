@@ -1,4 +1,4 @@
-# Reporting
+# Reportings
 
 So you want to report issues ? Let's define some broad guideline.
 
