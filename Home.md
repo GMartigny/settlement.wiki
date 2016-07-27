@@ -7,8 +7,8 @@ As most open-source projects, Settlement live thanks to contribution.
 Here's a few things you can do to help :
 
 * [[Reporting]]
-* [[Correcting]]
-* [[Improving]]
+* [[Correction]]
+* [[Improvement]]
 
 ## Graphics
 
