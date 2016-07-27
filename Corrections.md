@@ -1,4 +1,4 @@
-# Correction
+# Corrections
 
 Yeah, welcome to the correcting zone. \o/
 
