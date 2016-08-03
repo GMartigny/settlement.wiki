@@ -27,7 +27,7 @@ Clarity is what you're aiming for. Those rules will help everyone working togeth
 - Spaces nearly everywhere
 - Variable with meaningful name in cameCase
 - Comment your code
-- Max line length = 120, Max block size = 50, Max block depth = 5
+- Max line length = 120
 
 example :
 
