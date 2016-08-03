@@ -6,9 +6,11 @@ You want to make some change in this project and for that I'm thanksful.
 You'll find next what you need to know.
 
 ## Issues organization
-I'll try my best to keep all issue organized so you can pick easily which one suit best.
+I'll try my best to keep all issue organized so you can pick easily which one suit you best.
 
-Use and abuse of label are strongly advised. You can look after "Help wanted" to find something to do and refine with priority.
+Use and abuse of label are strongly advised. You can look after "Help wanted" to find something to do and then refine with priority.
+
+When you want to start working on something, ask for assignement so everyone can know that you're taking care of it.
 
 ## Pull request
 
