@@ -14,6 +14,9 @@ When you want to start working on something, ask for assignement so everyone can
 
 ## Pull request
 
+As long as I can, all PR will be look at and answered.
+
+Please use clear and verbose name for PR and commit.
 
 ## Code style
 Clarity is what you're aiming for. Those rules will help everyone working together.
@@ -22,7 +25,7 @@ Clarity is what you're aiming for. Those rules will help everyone working togeth
 - Ident with 4 spaces
 - Always put curly braces
 - Spaces nearly everywhere
-- Viariable with meaningful name in cameCase
+- Variable with meaningful name in cameCase
 - Comment your code
 - Max line length = 120, Max block size = 50, Max block depth = 5
 
