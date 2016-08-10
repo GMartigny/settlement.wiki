@@ -34,8 +34,8 @@ example :
     /**
      * Comment what you do
      */
-    function makeBeautifulCode () {
-        var code = "...";
+    function makeBeautifulCode (code) {
+        code = code || "";
         if (code.isNotPretty()) {
             return false;
         }
