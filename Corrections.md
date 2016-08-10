@@ -44,13 +44,13 @@ example :
         }
     }
 
-### JSHint
-You can use JsHint to check you coding style. It's already configured.
+### JSCS
+You can use JSCS to check you coding style. It's already configured on the repo. Some IDE support JSCS, or you can use the command line interface.
 
 Install using :
 
-    npm install -g jshint
+    npm install -g jscs
 
 Then run :
 
-    jshint js/
+    jscs js/
