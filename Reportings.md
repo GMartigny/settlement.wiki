@@ -4,7 +4,7 @@ So you want to report issues ? Let's define some broad guideline.
 
 ## Know the project
 
-Firstly, you need to well know the project and where it's now. You can go check the [[Changelog]].
+Firstly, you need to well know the project and where it's now. For that matter, you can go check the [[Changelog]].
 
 ## Check for clones
 
