@@ -43,14 +43,3 @@ example :
             return "// All good\n" + code;
         }
     }
-
-### JSCS
-You can use JSCS to check you coding style. It's already configured on the repo. Some IDE support JSCS, or you can use the command line interface.
-
-Install using :
-
-    npm install -g jscs
-
-Then run :
-
-    jscs js/
