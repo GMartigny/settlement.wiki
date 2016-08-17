@@ -2,13 +2,12 @@
 
 ## Contributing
 
-As most open-source projects, Settlement live thanks to contribution.
+As most open-source projects, Settlement live thanks to contributions.
 
 Here's a few things you can do to help :
 
 * [[Reportings]]
 * [[Corrections]]
-* [[Improvements]]
 
 ## Graphics
 
