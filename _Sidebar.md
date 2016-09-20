@@ -2,4 +2,3 @@
     * [[Reportings]]
     * [[Corrections]]
     * [[Improvements]]
-* [[Changelog]]
