@@ -12,12 +12,11 @@ There's a chance that someone already report your issue. Start by checking [all 
 
 ## Describe it
 
-You definitely find an issue. Use this patern to help you report it :
+You definitely find an issue. You can use this patern to help you report it :
 
-> * Topic : [Gameplay | Gaphics | Engine | Uknown] - [More precision]
-> * Navigator : [Name] [Version number]
+> * Topic : [Gameplay | Gaphics | Engine | Uknown | ...] - [More precision]
+> * Navigator : [Name] [Version]
 > * Game : [Game version]
-> * Reproduce : [Reproducing chance]
 > 
 > [Description]
 
@@ -25,6 +24,5 @@ example :
 * Topic : Engine - saves
 * Navigator : Chrome v51
 * Game : v0.1
-* Reproduce : 100%
 
 People's name are not saved.
