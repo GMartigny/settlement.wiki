@@ -2,7 +2,7 @@
 
 ## Contributing
 
-As most open-source projects, Settlement live thanks to contributions.
+As most open-source projects, Settlement lives thanks to contributions.
 
 Here's a few things you can do to help :
 
