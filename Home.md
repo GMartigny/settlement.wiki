@@ -8,6 +8,7 @@ Here's a few things you can do to help :
 
 * [[Reportings]]
 * [[Corrections]]
+* [[Improvements]]
 
 ## Graphics
 
