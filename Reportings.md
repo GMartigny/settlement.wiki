@@ -2,10 +2,6 @@
 
 So you want to report issues ? Let's define some broad guideline.
 
-## Know the project
-
-Firstly, you need to well know the project and where it's now. For that matter, you can go check the [Changelogs](https://github.com/GMartigny/settlement/releases).
-
 ## Check for clones
 
 There's a chance that someone already report your issue. Start by checking [all open issues](https://github.com/GMartigny/settlement/issues)
@@ -26,3 +22,6 @@ example :
 * Game : v0.1
 
 People's name are not saved.
+
+### Be precise
+Try to be as precise as you can. It'll greatly reduce the time to fix the bug.
