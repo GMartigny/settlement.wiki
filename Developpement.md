@@ -1,8 +1,8 @@
 # First steps
 
 To work on this project, you need :
-* [Node with NPM](https://docs.npmjs.com/getting-started/installing-node)
-* [Grunt-cli](http://gruntjs.com/getting-started)
+ * [Node with NPM](https://docs.npmjs.com/getting-started/installing-node)
+ * [Grunt-cli](http://gruntjs.com/getting-started)
 
 Then just run `npm install` inside the project folder and you're ready.
 
@@ -15,8 +15,17 @@ Just run `grunt taskname` on your terminal inside the project folder.
 
 ## Tasks
 
-* `grunt` : (without task name) Build, then wait for change on files to rebuild.
-* `grunt check` : Check all js files for lint with [jscs](http://jscs.info/)
-* `grunt build` : Build source files. Can be run with option
+ * `grunt` : (without task name) Build for developpement, then wait for change on files to rebuild.
+ * `grunt check` : Check all js files for lint with [jscs](http://jscs.info/)
+ * `grunt build` : Build source files. Can be run with option
   * `grunt build:dev` : (default) Build project with readable results.
   * `grunt build:prod` : Build project for production environment. (compressed, mangled and enclosed)
+
+
+# Tips
+
+## Globales
+
+ * `window.VERSION` hold the current game version
+ * `window.isDev` is truthy when using `grunt` or `grunt build:dev`
+
