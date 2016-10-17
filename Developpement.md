@@ -15,11 +15,12 @@ Just run `grunt taskname` on your terminal inside the project folder.
 
 ## Tasks
 
- * `grunt` : (without task name) Build for developpement, then wait for change on files to rebuild.
- * `grunt check` : Check all js files for lint with [jscs](http://jscs.info/)
- * `grunt build` : Build source files. Can be run with option
-  * `grunt build:dev` : (default) Build project with readable results.
-  * `grunt build:prod` : Build project for production environment. (compressed, mangled and enclosed)
+ * `grunt` (without task name) Build for developpement, then wait for change on files to rebuild.
+ * `grunt check` Check all js files for lint with [jscs](http://jscs.info/)
+ * `grunt images` Combine all images
+ * `grunt build` Build from source files (js, css, images). Can be run with options
+   * `grunt build:dev` (default) Build project with readable results.
+   * `grunt build:prod` Build project for production environment. (compressed, mangled and enclosed)
 
 
 # Tips
