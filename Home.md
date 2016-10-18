@@ -10,6 +10,8 @@ Here's a few things you can do to help :
 * [[Corrections]]
 * [[Improvements]]
 
+And be sure to check the [[Developpement]] page.
+
 ## Graphics
 
 I'm in need for graphical assets. If you want to get involve, please get in touch.
