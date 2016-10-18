@@ -2,6 +2,8 @@
 
 Yeah, welcome to the correcting zone. \o/
 
+First, check the [[Developpement]]'s page.
+
 You want to make some change in this project and for that I'm thanksful.
 You'll find next what you need to know.
 
