@@ -10,7 +10,7 @@ Here's a few things you can do to help :
 * [[Corrections]]
 * [[Improvements]]
 
-And be sure to check the [[Developpement]] page.
+And be sure to check the [[Developpement]]'s page.
 
 ## Graphics
 
