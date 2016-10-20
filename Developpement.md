@@ -26,7 +26,8 @@ Just run `grunt taskname` on your terminal inside the project folder.
 # Tips
 
 ## Globales
+A couple of globals are defined by grunt at build.
 
- * `window.VERSION` hold the current game version
- * `window.isDev` is truthy when using `grunt` or `grunt build:dev`
+ * `VERSION` hold the current game version
+ * `IS_DEV` is true when using developpement build
 
