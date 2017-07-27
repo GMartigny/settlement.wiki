@@ -27,7 +27,7 @@ Clarity is what you're aiming for. Those rules will help everyone working togeth
 - Ident with 4 spaces
 - Always put curly braces
 - Spaces nearly everywhere
-- Variable with meaningful name in cameCase
+- Variable with meaningful name in camelCase
 - Comment your code
 - Max line length = 120
 
