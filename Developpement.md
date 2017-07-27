@@ -47,7 +47,10 @@ example :
     Parent.prototype = {
         aFunc: function () {
             console.log("parent function");
-        }
+        },
+        anotherFunc: function () {
+            console.log("another parent function");
+        },
     };
     
     function Child () {
@@ -56,5 +59,6 @@ example :
     Child.extends(Parent, "Child", {
         aFunc: function () {
             this._aFunc(); // Will log "parent function"
+            this.anotherFunc(); // Will log "another parent function"
         }
     });
